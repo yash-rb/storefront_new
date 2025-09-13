@@ -1,0 +1,56 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+*.env
+
+# Pipenv (keep Pipfile + Pipfile.lock, but ignore backups)
+Pipfile.lock.bak
+Pipfile.bak
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+db.sqlite3
+media/
+
+# Migrations (optional: keep if team project)
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# Static files (collected)
+staticfiles/
+static/
+
+# IDE / Editor configs
+.vscode/
+.idea/
+*.swp
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Testing / coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# MyPy / Pytest / Pyright / Pylint
+.mypy_cache/
+.pytest_cache/
+.pyright/
+pylint-report.txt
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# Other
+*.sqlite3
